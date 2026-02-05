@@ -1,0 +1,41 @@
+{
+  "name": "@prashantshinde/inklog",
+  "version": "1.0.2",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "logger",
+    "terminal",
+    "chalk",
+    "cli",
+    "console",
+    "pretty-logger",
+    "colored-logs",
+    "log-formatter",
+    "dev-logger",
+    "inklog"
+  ],
+  "author": "prashantCoding Systems - prashanShindr853@gmail.com",
+  "license": "MIT",
+  "description": "A colorful and beautiful terminal logger for Node.js with fixed-width output and smart default messages.",
+  "homepage": "git+https://github.com/prashant43-creator/inklog#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prashant43-creator/inklog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/prashant43-creator/inklog.git/issues"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.7",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.8.3"
+  }
+}
